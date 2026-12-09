@@ -31,7 +31,7 @@ I'm interested in remote sensing, 3D modeling and drone flight, and this project
 
 ## Processing
 
-Hardware: Late 2012 Mac mini (2.5 GHz i5, 4 threads, 16 GB RAM) running Ubuntu Server 26.04 LTS, with WebODM in Docker.
+Hardware: Late 2012 Mac mini (2.5 GHz i5, 4 threads, 16 GB RAM) running Ubuntu Server 26.04 LTS, with WebODM in Docker. The server build is documented in [geospatial-homelab](https://github.com/Stayoutdoors/geospatial-homelab).
 
 ### Pass 1: Fast Orthophoto (didn't work)
 

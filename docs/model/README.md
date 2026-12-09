@@ -1,2 +1,3 @@
-Put the exported model here as `mare-island-bando.glb` (WebODM: Download Assets, Textured Model, glTF/GLB).
-Keep it under 100 MB, GitHub's per-file limit. Use the Draco-compressed .glb if WebODM offers one.
+`mare-island-bando.glb` is the textured 3D model from pass 3b (WebODM: Download Assets, Textured Model, GLB).
+
+It was cropped to the building and its grounds, and the georeferencing (real-world coordinates) was removed before publishing. The viewer page in [`docs/index.html`](../index.html) loads it.
