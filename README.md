@@ -10,18 +10,18 @@ A drone survey of an abandoned building ("bando") on the north end of Mare Islan
 
 - **Location:** north end of Mare Island, Vallejo, CA, near the former Mare Island Naval Hospital grounds and the edge of the marsh
 - **Subject:** a vacant flat-roofed concrete building with a rooftop stair tower and skylights, probably from the 1930s or 40s
-- **Building name/number:** _TBD_
+- **Building name/number:** not yet identified
 
 ## Purpose
 
-_TBD: why this site, and what the model is for (documentation, practice, portfolio)._
+I'm interested in remote sensing, 3D modeling and drone flight, and this project brings all three together. It was the first mission for my DJI Mini 5 Pro, and a way to practice the full workflow in one place: planning and flying the survey, processing the photos with photogrammetry, building the point cloud and 3D model, and turning it into a map product.
 
 ## Flight
 
 | Item | Value |
 |---|---|
 | Date | March 9, 2026 |
-| Aircraft / camera | DJI (camera model FC9313) |
+| Aircraft / camera | DJI Mini 5 Pro (camera model FC9313) |
 | Images used | 467 JPGs (about 5.1 GB), 4096 × 3072 |
 | Capture window | about 1:38 to 2:11 PM |
 | Flight pattern | A straight-down grid plus manual angled and level shots around the building |
