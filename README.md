@@ -2,7 +2,9 @@
 
 A drone survey of an abandoned building ("bando") on the north end of Mare Island in Vallejo, California. The photos were processed into an orthophoto and a 3D model with [WebODM](https://github.com/OpenDroneMap/WebODM), running on a self-hosted home server.
 
-> Status: the orthophoto is done (pass 3a). The 3D model (pass 3b) is processing. A web viewer for the finished model lives in [`docs/`](docs/) and will be published with GitHub Pages.
+> Status: done. Clean orthophoto (pass 3a) and textured 3D model (pass 3b). A web viewer for the model lives in [`docs/`](docs/) and will be published with GitHub Pages.
+
+![Textured 3D model](screenshots/13-textured-front.png)
 
 ## Site
 
@@ -63,9 +65,9 @@ The task finished without errors, but only 13 photos made it into the reconstruc
 | feature-quality | **ultra** (features searched at the full 2048 px) |
 | min-num-features | **16000** (default is 10000) |
 | auto-boundary | off |
-| Processing time | _TBD_ |
-| Peak RAM | _TBD_ |
-| Reconstructed images | _TBD_ |
+| Processing time | 52 min |
+| Points | 243,713 |
+| Reconstructed images | not recorded (the project was deleted before the report was saved) |
 
 ![Pass 2 options](screenshots/06a-sfm-options.png)
 ![Pass 2 processing](screenshots/06c-3d-processing.png)
@@ -120,17 +122,53 @@ At full zoom you can see the roof gravel, the open skylight hatches and the vent
 | feature-quality | ultra |
 | min-num-features | 16000 |
 | auto-boundary | off |
-| Processing time | _TBD_ |
-| Reconstructed images | _TBD_ |
+| Processing time | 1 h 52 min |
+| Reconstructed images | **339 of 357 (95.0%)** |
+| Detected features (median per photo) | 8,248 |
+| Sparse points | 192,980 |
+| Dense points | 8,676,332 |
+| Ground sampling distance | 0.95 cm/pixel |
+| Area covered | about 8,460 m² |
+| Average reprojection error | 0.65 px |
+| Relative accuracy | 10.4 cm horizontal, 9.6 cm vertical |
+
+The model captures both wings, the rooftop stair tower, the skylights, the small side buildings and the graffiti on every wall the drone could see.
+
+Textured model:
+
+![Textured model, front](screenshots/13-textured-front.png)
+![Textured model, courtyard](screenshots/16-textured-courtyard.png)
+![Textured model, aerial](screenshots/20-textured-aerial.png)
+![Textured model, east side](screenshots/14-textured-east.png)
+![Textured model, side buildings](screenshots/15-textured-annex.png)
+![Textured model, long side](screenshots/17-textured-long-side.png)
+![Textured model, overview](screenshots/18-textured-overview.png)
+![Textured model, top down](screenshots/21-textured-top-down.png)
+
+Dense point cloud (8.7 million points):
+
+![Point cloud, overview](screenshots/06-3d-model.png)
+![Point cloud, wings](screenshots/07-3d-wings.png)
+![Point cloud, front](screenshots/08-3d-front.png)
+![Point cloud, courtyard](screenshots/09-3d-courtyard.png)
+![Point cloud, east wing](screenshots/10-3d-east-wing.png)
+![Point cloud, long side](screenshots/11-3d-long-side.png)
+![Point cloud, alley](screenshots/12-3d-alley.png)
+
+Both finished tasks:
+
+![Finished tasks](screenshots/19-tasks-complete.png)
+
+**Weak spots:** speckled edges where photo coverage thinned out, rough texture on bushes and trees, and some patchiness in shadowed corners between the wings.
 
 ## Results at a glance
 
 | Pass | Photos in | Photos used | Result |
 |---|---|---|---|
 | 1. Fast Orthophoto, all photos | 467 | 13 (2.8%) | One small patch of roof |
-| 2. Default 3D, all photos | 467 | _TBD_ | Smeared orthophoto |
+| 2. Default 3D, all photos | 467 | not recorded | 243,713 points, smeared orthophoto |
 | 3a. Fast Orthophoto, straight-down only | 113 | 112 (99.1%) | Clean orthophoto of the whole site |
-| 3b. Default 3D, no near-horizontal shots | 357 | _TBD_ | _TBD_ |
+| 3b. Default 3D, no near-horizontal shots | 357 | 339 (95.0%) | Textured 3D model, 8.7 million-point cloud |
 
 ## Server note: Mac mini fan control on Linux
 
