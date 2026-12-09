@@ -1,12 +1,16 @@
 # Screenshots
 
-Save screenshots here as PNGs with these names so the main README picks them up:
+| File | Shows |
+|---|---|
+| `01-task-options.png` | Pass 1 task options (Fast Orthophoto, 2048 px) |
+| `02-processing.png` | Pass 1 task card while processing |
+| `02b-cockpit-cpu-memory.png` | CPU and memory during pass 1 |
+| `04a-fast-ortho-incomplete.png` | The incomplete pass 1 orthophoto |
+| `06a-sfm-options.png` | Pass 2 Structure From Motion options |
+| `06b-cockpit-3d-run.png` | CPU and memory during pass 2 |
+| `06c-3d-processing.png` | Pass 2 task card while processing |
+| `06d-sensors-fan-fixed.png` | Fan speed and temperatures after installing mbpfan |
 
-1. `01-task-options.png`: WebODM task options (Fast Orthophoto, 2048 px resize), before clicking Start
-2. `02-processing.png`: the task card while processing (a Cockpit memory graph is a nice extra)
-3. `03-task-complete.png`: the finished task card with processing time
-4. `04-ortho-full.png`: the orthophoto in View Map, zoomed out on the whole site
-5. `05-ortho-detail.png`: the orthophoto zoomed in on the roof
-6. `06-3d-model.png`: the 3D view from the Default pass
+Still to add: pass 2 finished task card, orthophoto (whole site and roof detail), and 3D model views.
 
-Before adding one, check it for people or personal belongings, and crop or blur them out.
+Before adding a screenshot, check it for people, personal belongings, or a street map that pinpoints the site, and crop or blur them out.

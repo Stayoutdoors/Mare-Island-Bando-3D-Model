@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mare Island Bando 3D Model</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #111; color: #eee; }
+    header { padding: 16px 20px; }
+    h1 { margin: 0 0 4px; font-size: 1.4rem; }
+    p { margin: 0; color: #aaa; font-size: 0.95rem; }
+    model-viewer { width: 100%; height: calc(100vh - 110px); background: #1b1b1b; }
+    footer { padding: 8px 20px; font-size: 0.8rem; color: #888; }
+    a { color: #8ab4f8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mare Island Bando 3D Model</h1>
+    <p>An abandoned building on the north end of Mare Island, Vallejo, CA. Drag to rotate, scroll or pinch to zoom.</p>
+  </header>
+  <model-viewer
+    src="model/mare-island-bando.glb"
+    alt="3D model of an abandoned building on Mare Island"
+    camera-controls
+    touch-action="pan-y"
+    auto-rotate
+    shadow-intensity="1"
+    exposure="1">
+  </model-viewer>
+  <footer>
+    Built from 467 drone photos processed in WebODM on a home server.
+    <a href="https://github.com/Stayoutdoors/Mare-Island-bando-3D-model">How it was made</a>
+  </footer>
+</body>
+</html>
