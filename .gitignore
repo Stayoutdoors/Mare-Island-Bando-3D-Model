@@ -1,0 +1,22 @@
+# Keep raw drone imagery and large outputs out of the repo
+*.JPG
+*.jpg
+*.JPEG
+*.jpeg
+*.DNG
+*.dng
+*.MP4
+*.mp4
+*.MOV
+*.mov
+*.SRT
+*.tif
+*.tiff
+*.laz
+*.las
+*.ply
+*.obj
+*.zip
+
+# macOS
+.DS_Store
