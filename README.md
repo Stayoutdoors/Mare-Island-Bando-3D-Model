@@ -8,6 +8,8 @@ A drone survey of an abandoned building (bando) on the north end of Mare Island 
 
 **[Open the interactive 3D model](https://stayoutdoors.github.io/Mare-Island-Bando-3D-Model/)** (drag to orbit, scroll to zoom).
 
+![Textured 3D model, front](screenshots/13-textured-front.png)
+
 ## Site
 
 - **Location:** north end of Mare Island, Vallejo, CA, near the former Mare Island Naval Hospital grounds and the edge of the marsh
