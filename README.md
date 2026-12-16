@@ -1,6 +1,6 @@
-# Mare Island Bando 3D Model
+# Mare Island Abandoned Building 3D Model
 
-A drone survey of an abandoned building (bando) on the north end of Mare Island in Vallejo, California. The photos were processed into an orthophoto and a 3D model with [WebODM](https://github.com/OpenDroneMap/WebODM), running on a self-hosted home server.
+A drone survey of a vacant building on the north end of Mare Island in Vallejo, California. The photos were processed into an orthophoto and a 3D model with [WebODM](https://github.com/OpenDroneMap/WebODM), running on a self-hosted home server.
 
 > Status: done. Clean orthophoto (pass 3a) and textured 3D model (pass 3b).
 
