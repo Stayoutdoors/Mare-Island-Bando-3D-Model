@@ -1,6 +1,6 @@
 # Mare Island Abandoned Building 3D Model
 
-A drone survey of a vacant building on the north end of Mare Island in Vallejo, California. The photos were processed into an orthophoto and a 3D model with [WebODM](https://github.com/OpenDroneMap/WebODM), running on a self-hosted home server.
+A drone survey of an abandoned building on the north end of Mare Island in Vallejo, California. The photos were processed into an orthophoto and a 3D model with [WebODM](https://github.com/OpenDroneMap/WebODM), running on a self-hosted home server.
 
 > Status: done. Clean orthophoto (pass 3a) and textured 3D model (pass 3b).
 
@@ -13,7 +13,7 @@ A drone survey of a vacant building on the north end of Mare Island in Vallejo, 
 ## Site
 
 - **Location:** north end of Mare Island, Vallejo, CA, near the former Mare Island Naval Hospital grounds and the edge of the marsh
-- **Subject:** a vacant flat-roofed concrete building with a rooftop stair tower and skylights, probably from the 1930s or 40s
+- **Subject:** an abandoned flat-roofed concrete building with a rooftop stair tower and skylights, probably from the 1930s or 40s
 - **Building name/number:** not yet identified
 
 ## Purpose
