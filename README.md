@@ -4,9 +4,9 @@ A drone survey of an abandoned building on the north end of Mare Island in Valle
 
 > Status: done. Clean orthophoto (pass 3a) and textured 3D model (pass 3b).
 
-[![Spinning textured 3D model. Click to open the interactive viewer.](screenshots/00-spin.gif)](https://stayoutdoors.github.io/Mare-Island-Bando-3D-Model/)
+[![Spinning textured 3D model. Click to open the interactive viewer.](screenshots/00-spin.gif)](https://stayoutdoors.github.io/Mare-Island-3D-Model/)
 
-**[Open the interactive 3D model](https://stayoutdoors.github.io/Mare-Island-Bando-3D-Model/)** (drag to orbit, scroll to zoom).
+**[Open the interactive 3D model](https://stayoutdoors.github.io/Mare-Island-3D-Model/)** (drag to orbit, scroll to zoom).
 
 ![Textured 3D model, front](screenshots/13-textured-front.png)
 
